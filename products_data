@@ -1,16 +1,16 @@
-product_id	product_name	category	price
-P101	Laptop	Electronics	500
-P102	Notebook	Stationery	150
-P103	Printer	Electronics	800
-P104	Office Chair	Furniture	1200
-P105	Desk	Furniture	800
-P106	Pen Pack	Stationery	50
-P107	Water Bottle	Accessories	150
-P108	Smartphone	Electronics	1500
-P109	Backpack	Accessories	250
-P110	Table Lamp	Furniture	500
-P111	Monitor	Electronics	700
-P112	Keyboard	Electronics	300
-P113	Mouse	Electronics	200
-P114	Whiteboard	Office Supplies	600
-P115	Calculator	Stationery	350
+product_id	product_name	  category	      price
+P101	      Laptop	        Electronics	    500
+P102	      Notebook	      Stationery	    150
+P103	      Printer	        Electronics	    800
+P104	      Office Chair	  Furniture	      1200
+P105	      Desk	          Furniture	      800
+P106	      Pen Pack	      Stationery	    50
+P107	      Water Bottle	  Accessories	    150
+P108	      Smartphone	    Electronics	    1500
+P109	      Backpack	      Accessories	    250
+P110	      Table Lamp	    Furniture	      500
+P111	      Monitor	        Electronics	    700
+P112	      Keyboard	      Electronics	    300
+P113	      Mouse	          Electronics  	  200
+P114	      Whiteboard	    Office Supplies	600
+P115	      Calculator	    Stationery	    350
